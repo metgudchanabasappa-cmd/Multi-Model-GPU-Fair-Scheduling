@@ -1,0 +1,6 @@
+numpy
+pandas
+openvino
+streamlit
+plotly
+matplotlib

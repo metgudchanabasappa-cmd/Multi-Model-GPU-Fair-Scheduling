@@ -1,0 +1,4 @@
+Algorithm,Model_A_Dispatched,Model_B_Dispatched,Model_C_Dispatched,Dispatch_Fairness
+FCFS,40,0,0,0.3333
+ROUND ROBIN,14,13,13,0.9988
+WEIGHTED ROUND ROBIN,20,10,10,1.0

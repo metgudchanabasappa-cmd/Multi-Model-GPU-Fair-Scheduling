@@ -1,0 +1,4 @@
+Algorithm,Completed,Failed,Model_A,Model_B,Model_C,Throughput,Average_Waiting_ms,Total_Time_seconds
+FCFS,70,0,40,20,10,69.069039,0.953227,1.0124
+ROUND ROBIN,70,0,40,20,10,69.189179,1.000913,1.0124
+WEIGHTED ROUND ROBIN,70,0,40,20,10,69.143437,0.993351,1.0124

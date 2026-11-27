@@ -1,0 +1,4 @@
+Algorithm,Throughput_mean,Throughput_std,Average_Waiting_ms_mean,Average_Waiting_ms_std,Average_Execution_ms_mean,Average_Execution_ms_std,Maximum_Queue_Length_mean,Maximum_Queue_Length_std,Jain_Weighted_Fairness_mean,Jain_Weighted_Fairness_std,Runs,Completed_per_run,Failed_per_run
+FCFS,2976.9485,128.4728,252.8783,14.2616,0.2493,0.0114,1488.0,4.0,0.974,0.0,5,1500,0
+ROUND ROBIN,2911.7505,93.0515,261.7201,12.0986,0.254,0.0055,1491.6,1.3416,0.974,0.0,5,1500,0
+WEIGHTED ROUND ROBIN,2940.5438,102.6804,254.2732,10.1728,0.2534,0.012,1489.4,1.9494,0.974,0.0,5,1500,0
